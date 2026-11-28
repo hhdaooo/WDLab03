@@ -1,0 +1,1720 @@
+<!doctype html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="theme-color" content="#121011">
+        <meta name="description" content="VibeVault — không gian lưu trữ và thưởng thức âm nhạc cá nhân.">
+        <title>VibeVault — Thư viện âm nhạc cá nhân</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="app">
+            <input class="filter-control" type="radio" name="genre" id="filter-all" checked>
+            <input class="filter-control" type="radio" name="genre" id="filter-pop">
+            <input class="filter-control" type="radio" name="genre" id="filter-ballad">
+            <input class="filter-control" type="radio" name="genre" id="filter-hiphop">
+            <input class="filter-control" type="radio" name="genre" id="filter-rock">
+
+            <header class="topbar">
+                <div class="topbar-inner">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark">♫</span>Vibe<span>Vault</span>
+                    </a>
+                    <nav class="main-nav" aria-label="Điều hướng chính">
+                        <a class="nav-link active" href="#home"><span class="nav-icon">⌂</span>Tổng quan</a>
+                        <a class="nav-link" href="#library"><span class="nav-icon">♫</span>Thư viện</a>
+                        <a class="nav-link" href="#playlist"><span class="nav-icon">▤</span>Tuyển chọn</a>
+                        <a class="nav-link" href="#add-song"><span class="nav-icon">＋</span>Thêm nhạc</a>
+                    </nav>
+                    <div class="top-actions">
+                        <a class="btn btn-primary" href="#add-song">＋ Thêm bài hát</a>
+                        <span class="avatar" aria-label="Tài khoản cá nhân">V</span>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main" id="home">
+                <section class="hero" aria-label="Giới thiệu nổi bật">
+                    <div class="hero-media">
+                        <img class="hero-art" src="assets/covers/nshv.png" alt="Bìa nhạc Ngôi Sao Hy Vọng">
+                    </div>
+                    <div class="hero-content">
+                        <span class="chip">Không gian âm nhạc cá nhân</span>
+                        <h1>Chạm vào từng<br>nhịp điệu cảm xúc.</h1>
+                        <p>Từ những giai điệu Pop tươi sáng, Ballad sâu lắng đến chất Hip-hop cá tính và Rock bùng nổ. Chọn bản nhạc đúng tâm trạng và tận hưởng theo cách riêng của bạn.</p>
+                        <div class="hero-buttons">
+                            <a class="btn btn-primary" href="#ngoi-sao-hy-vong">▶ Nghe Ngôi Sao Hy Vọng</a>
+                            <a class="btn btn-outline" href="#library">Khám phá 15 bài hát</a>
+                        </div>
+                    </div>
+                </section>
+
+               
+                <section class="stats" aria-label="Tổng quan thư viện">
+                    <div class="stat">
+                        <b>15</b>
+                        <span>Bản thu trong kho lưu trữ</span>
+                    </div>
+                    <div class="stat">
+                        <b>04</b>
+                        <span>Dòng nhạc: Pop · Ballad · Hip-hop · Rock</span>
+                    </div>
+                    <div class="stat">
+                        <b>08</b>
+                        <span>Nghệ sĩ &amp; nhóm nhạc góp mặt</span>
+                    </div>
+                </section>
+
+                <section id="library" aria-labelledby="library-title">
+                    <div class="section-header">
+                        <div>
+                            <h2 id="library-title">Kho nhạc cá nhân</h2>
+                            <p>Lọc nhanh theo thể loại, phát trực tiếp và mở rộng để xem lời bài hát</p>
+                        </div>
+                        <div class="filters" aria-label="Lọc thể loại">
+                            <label for="filter-all">Tất cả (15)</label>
+                            <label for="filter-pop">Pop</label>
+                            <label for="filter-ballad">Ballad</label>
+                            <label for="filter-hiphop">Hip-hop</label>
+                            <label for="filter-rock">Rock</label>
+                        </div>
+                    </div>
+
+                    <div class="gallery">
+                        <article class="song" id="can-gac-mua-he" data-genre="pop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/can_gac_mua_he.png" alt="Bìa album Citopia" loading="lazy">
+                                <span class="song-number">01</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Căn Gác Mùa Hè</h3>
+                                    <p class="artist">Phùng Khánh Linh</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Pop</span>
+                                <span>3:39 · 2022</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Căn Gác Mùa Hè">
+                                <source src="assets/audio/can_gac_mua_he.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>Phùng Khánh Linh</dd>
+                                        <dt>Album</dt>
+                                        <dd>Citopia</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>City Pop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2022</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>3:39</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        Cành đào đón gió từng đêm hè
+                                        Lung lay tán lá tưới mát tình ngây dại
+                                        Mê man nụ hôn ướt mềm
+                                        Phiêu bồng gọi mời ánh trăng
+                                        Anh cứ thế làm em điêu đứng
+
+                                        Giữa chốn mộng mơ, chất ngất tình thơ
+                                        Đắm đuối ngẩn ngơ, cuộn tròn bên anh mãi
+                                        Chẳng muốn ngày mai, chẳng muốn một ai
+                                        Chỉ muốn cùng anh mật ngọt nơi căn gác
+
+                                        Ước rằng em dám đối diện anh, ước rằng em sẽ nói thật nhanh
+                                        Níu lại anh dù biết mỏng manh, thôi trú thân một mình căn gác
+                                        Ước mình yêu nhau mãi vậy thôi, ước mình bên nhau mãi vậy thôi
+                                        Níu lại đây giây phút bình yên, mùa hè yêu dấu
+
+                                        Hey darling, I'm your sweet summer
+                                        Hey darling, I-I love you so
+
+                                        Tối tối nhắm mắt đan gối lên nhau
+                                        Một hai ba bốn nụ hôn em muốn bay bay bay
+                                        Tối tối nhắm mắt đan gối lên nhau
+                                        Tìm mật ngọt nơi căn gác
+                                        Tay xoay chạm ánh trăng
+
+                                        Ước rằng em dám đối diện anh, ước rằng em sẽ nói thật nhanh
+                                        Níu lại anh dù biết mỏng manh, thôi trú thân một mình căn gác
+                                        Ước mình yêu nhau mãi vậy thôi, ước mình bên nhau mãi vậy thôi
+                                        Níu lại đây giây phút bình yên, mùa hè yêu dấu
+
+                                        Hey darling, I'm your sweet summer
+                                        Hey darling, I-I love you so
+
+                                        Ước rằng em dám đối diện anh, ước rằng em sẽ nói thật nhanh (hey darling, I'm your sweet summer)
+                                        Níu lại anh dù biết mỏng manh, thôi trú thân một mình căn gác
+                                        Ước mình yêu nhau mãi vậy thôi, ước mình bên nhau mãi vậy thôi (hey darling, I-I love you so)
+                                        Níu lại đây giây phút bình yên, mùa hè yêu dấu
+                                    </div>
+                                    <p class="player-note">Bản thu thuộc quyền phát hành và quản lý của Hãng Đĩa Thời Đại kết hợp cùng Yin Yang Media.</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="ngoi-sao-hy-vong" data-genre="pop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/nshv.png" alt="Bìa album CONGBDAY" loading="lazy">
+                                <span class="song-number">02</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Ngôi Sao Hy Vọng</h3>
+                                    <p class="artist">CONGB</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Pop</span>
+                                <span>4:07 · 2026</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Ngôi Sao Hy Vọng">
+                                <source src="assets/audio/nshv.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>CONGB</dd>
+                                        <dt>Album</dt>
+                                        <dd>CONGBDAY</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Pop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2026</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>4:07</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Intro]
+                                        (Ooh-ooh-ooh, ooh-ah, ah-hooh-ooh-ooh)
+
+                                        [Verse 1]
+                                        Từ ngày đầu tiên làm quen
+                                        Anh đã cho mình đem lòng đi suốt đêm mơ mộng đến em
+                                        Oh dường như anh gặp may
+                                        Em từ đầu chạy ngay vào sâu, trong trái tim vẫn đang ngủ say
+
+                                        [Refrain]
+                                        Anh đã thấy ánh mắt ấy ta trao nhau, trông si mê đến vậy
+                                        Anh đã thấy ánh nắng ghé ngang qua đây, thức giấc thế giới này
+                                        Anh dành hết đơn phương bấy lâu nay, đặt hết ngôi sao hy vọng này
+                                        Quyết tâm ngỏ lời em đêm nay
+
+                                        [Chorus]
+                                        Anh muốn được là người tiếp theo yêu em
+                                        Thay mặt cho bao chàng trai ngoài kia chăm sóc em
+                                        Chưa có một ai làm trái tim anh
+                                        Rung động như thế, oh-ooh-woah-oh-oh
+                                        Thật lòng chẳng cần phải thấy đích đến đâu
+                                        Chỉ cần bên em là anh đã trở thành quán quân rồi
+                                        Đặt cược tất cả tình yêu, anh có dành cho em
+                                        
+                                        [Verse 2]
+                                        Okay, lên xe em ơi, anh sẽ đưa em đi chơi
+                                        Mình cùng vi vu mà không sợ mưa rơi
+                                        Nếu còn chơi vơi anh sẽ trao em đôi môi
+                                        Việc của em chỉ cần yêu mình anh thôi
+                                        Baby ơi hãy để anh
+                                        Mang cho em thêm nụ cười
+                                        Viết cho em bao câu ca tuyệt vời
+                                        Hát lên thay cho tâm tư từ lâu chẳng dám ngỏ lời
+
+                                        [Pre-Chorus]
+                                        Mà chẳng biết em có phải lòng anh không
+                                        Baby hãy nói ra, đừng để tình đợi mong
+                                        Trái tim anh vẫn để một khoảng trống
+                                        Chờ em đến và mình cùng nhau say đắm
+
+                                        [Chorus]
+                                        Anh muốn được là người tiếp theo yêu em
+                                        Thay mặt cho bao chàng trai ngoài kia chăm sóc em
+                                        Chưa có một ai làm trái tim anh
+                                        Rung động như thế, oh-ooh-woah-oh-oh
+                                        Thật lòng chẳng cần phải thấy đích đến đâu
+                                        Chỉ cần bên em là anh đã trở thành quán quân rồi
+                                        Đặt cược tất cả tình yêu, anh có dành cho em
+
+                                        [Bridge]
+                                        Có lúc trong anh mỏi mệt và hoài nghi
+                                        Chẳng biết anh nên ở lại hay rời đi
+                                        Những thứ anh đang mơ mộng
+                                        Liệu rằng có quá xa ngoài tầm tay với
+                                        [Refrain]
+                                        Nhưng anh đã thấy ánh mắt ấy ta trao nhau, trông si mê đến vậy
+                                        Anh lại thấy ánh nắng ghé ngang qua đây, thức giấc thế giới này
+                                        Thôi gạt hết bao nhiêu âu lo đi, đặt hết ngôi sao hy vọng này
+                                        Quyết tâm, quyết tâm, quyết tâm, yeah
+
+                                        [Chorus]
+                                        Anh muốn được là người tiếp theo yêu em
+                                        Thay mặt cho bao chàng trai ngoài kia chăm sóc em
+                                        Chưa có một ai làm trái tim anh
+                                        Rung động như thế, oh-ooh-woah-oh-oh
+                                        Thật lòng chẳng cần phải thấy đích đến đâu
+                                        Chỉ cần bên em là anh đã trở thành quán quân rồi
+                                        Đặt cược tất cả tình yêu, anh có dành cho em
+
+                                        [Outro]
+                                        Ngôi sao hy vọng, ngôi sao dẫn lối anh
+                                        Ngôi sao hy vọng, ngôi sao đến bên em
+                                        Ngôi sao hy vọng, ngôi sao dẫn lối anh
+                                        Ngôi sao hy vọng, ngôi sao đến bên em
+                                        Ngôi sao hy vọng, ngôi sao dẫn lối anh
+                                        Ngôi sao hy vọng, ngôi sao đến bên em
+                                        Ngôi sao hy vọng, ngôi sao dẫn lối anh
+                                        Ngôi sao hy vọng, ngôi sao đến bên em
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về VIVI ENM Co., Ltd. (℗ 2026 VIVI ENM Co. Ltd.) và được phân phối kỹ thuật số thông qua Universal Music Group.</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="nhung-ngay-nang-dep" data-genre="pop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/nhung_ngay_nang_dep.png" alt="Bìa album Những Ngày Nắng Đẹp" loading="lazy">
+                                <span class="song-number">03</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Những Ngày Nắng Đẹp</h3>
+                                    <p class="artist">Minh Tốc &amp; Lam</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Pop</span>
+                                <span>4:19 · 2021</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Những Ngày Nắng Đẹp">
+                                <source src="assets/audio/nhung_ngay_nang_dep.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>Minh Tốc &amp; Lam</dd>
+                                        <dt>Album</dt>
+                                        <dd>Những Ngày Nắng Đẹp</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Pop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2021</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>4:19</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        Này em
+                                        Đang tìm kiếm điều chi?
+                                        Mỗi khi
+                                        Người ta bỏ em đi
+
+                                        Và như bao lần đầu
+                                        Em còn nhớ, em còn khóc, em còn thương
+                                        Vẫn như bao lần cuối
+                                        Anh luôn say trong giấc mộng chăn gối
+
+                                        Dù giữ môi hôn níu chặt hương thơm nơi thịt da
+                                        Liệu trái tim kia có lỡ
+                                        Phút giây nào giống như yêu
+
+                                        Những ngày nắng đẹp sẽ phơi tâm hồn em
+                                        Câu chuyện đã qua sẽ bạc màu trước thời gian
+                                        Cho dù trong lòng còn bao điều chưa nói ra
+
+                                        Trái tim nếu còn vương vấn với tình yêu
+                                        Thì xin em lòng thành đáp lại giấc mộng lành
+                                        Cho dù chỉ là những lời dối gian
+
+                                        Và như bao lần đầu
+                                        Em còn nhớ, em còn khóc, em còn thương
+                                        Vẫn như bao lần cuối
+                                        Anh luôn say trong giấc mộng chăn gối
+
+                                        Dù giữ môi hôn níu chặt hương thơm nơi thịt da
+                                        Liệu trái tim kia có lỡ
+                                        Phút giây nào giống như yêu
+
+                                        Những ngày nắng đẹp sẽ phơi tâm hồn em
+                                        Câu chuyện đã qua sẽ bạc màu trước thời gian
+                                        Cho dù trong lòng còn bao điều chưa nói ra
+
+                                        Trái tim nếu còn vương vấn với tình yêu
+                                        Thì xin em lòng thành đáp lại giấc mộng lành
+                                        Cho dù chỉ là những lời dối gian
+
+                                        Có cơn mưa nào rơi mãi trên hàng mi
+                                        Có cơn mê nào mãi mãi chẳng thức dậy
+                                        Cho dù vẫn biết tình yêu như một trò chơi
+                                        Thì xin em hãy mãi lừa dối tôi
+
+                                        Những ngày nắng đẹp sẽ phơi tâm hồn em
+                                        Câu chuyện đã qua sẽ bạc màu trước thời gian
+                                        Cho dù trong lòng còn bao điều chưa nói ra
+
+                                        Trái tim nếu còn vương vấn với tình yêu
+                                        Thì xin em lòng thành đáp lại giấc mộng lành
+                                        Cho dù chỉ là những lời dối gian
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về Katana Records (℗ 2021 Katana Records) và được phân phối độc quyền thông qua Universal Music Pte. Ltd.</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="cho-chut" data-genre="pop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/cho_chut.jpg" alt="Bìa bài hát Chờ chút" loading="lazy">
+                                <span class="song-number">04</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>chờ chút...</h3>
+                                    <p class="artist">CONGB</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Pop</span>
+                                <span>3:37 · 2026</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát chờ chút...">
+                                <source src="assets/audio/cho_chut.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>CONGB</dd>
+                                        <dt>Album</dt>
+                                        <dd>- Single -</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Pop/R&amp;B</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2026</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>3:37</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Verse 1]
+                                        Đêm đêm anh vẫn ngồi đếm
+                                        Còn bao tháng ngày trôi qua, thì mình sẽ hết yêu xa
+                                        Thêm bao nhiêu bản tình ca từ nơi anh
+                                        Để làm ngắn hơn bấy nhiêu đoạn đường đi về nơi em
+
+                                        [Pre-Chorus]
+                                        Còn bận tâm điều chi không?
+                                        Biết em công việc chưa xong
+                                        Mỗi khi buồn hay lăn tăn, cứ nói anh nghe
+                                        Trời bên ấy tạnh mưa chưa?
+                                        Vẫn còn đây một chút nắng
+                                        Gửi đến em để thay anh ở bên cạnh em
+
+                                        [Chorus]
+                                        Chờ anh chút thôi, khi mùa đông vừa sang
+                                        Xếp lại hết ngổn ngang
+                                        Chờ chút thôi, rồi anh sẽ tìm tới
+                                        Chờ anh chút thôi, đã phiền em phải đợi
+                                        Có anh ở đây rồi
+                                        Vẫn gần em thôi, dù xa cách khung trời
+
+                                        [Verse 2]
+                                        Uh, yeah
+                                        Từng ngày anh xoay, xoay vòng ở bên trong một thế giới
+                                        Nơi cất nhiều bí mật đợi kể mình em thôi
+                                        Anh mong ánh mắt, bờ môi
+                                        Mùi perfume ấy, trời ơi
+                                        Con tim như muốn nở hoa ngây ngất lòng ta
+                                        Và em chờ chút
+                                        Để anh thi nốt vòng này, rồi anh sẽ vút (Vút bay)
+                                        Về bên my baby luôn và ngay, yeah
+                                        Còn chần chờ chi
+                                        Bao tâm trí anh, em cứ lấy hết đi
+                                        Vì giờ chỉ mong điều duy nhất là ôm lấy em vào lòng
+                                        
+                                        [Pre-Chorus]
+                                        (Alo? Alo?)
+                                        Biết em công việc chưa xong
+                                        Mỗi khi buồn hay lăn tăn, cứ nói ra hết, ah-yah
+                                        Trời bên ấy tạnh mưa chưa?
+                                        Vẫn còn đây một chút nắng
+                                        Gửi đến em để thay anh mặt anh yêu em
+
+                                        [Chorus]
+                                        Chờ anh chút thôi, khi mùa đông vừa sang
+                                        Xếp lại hết ngổn ngang
+                                        Chờ chút thôi, rồi anh sẽ tìm tới (Ah-yeah)
+                                        Chờ anh chút thôi, đã phiền em phải đợi
+                                        Có anh ở đây rồi
+                                        Vẫn gần em thôi, dù xa cách khung trời
+
+                                        [Bridge]
+                                        Và khi đêm tối vây quanh, thật may khi có trong anh
+                                        Một người vẫn đang còn đợi anh, chẳng hề thay đổi
+                                        Dù có đôi khi lạc lối, anh vẫn thấy được đường về
+                                        Ngàn cây số giữa hai ta cũng chẳng thấy xa là bao
+                                        Ah-ah-ah-ah, ah-ah-ah-ah
+
+                                        [Outro]
+                                        Chờ anh chút thôi, chút thôi, hmm-hmm
+                                        Bước thêm vài bước, anh đã về đây rồi
+                                    </div>
+                                    <p class="player-note">Thuộc quyền sở hữu và phát hành của Công Ty Cổ Phần Vie Channel (thuộc tổ hợp DatVietVAC) — đơn vị sản xuất chương trình Tinh Hà "Say Hi".</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="nho-em-8-lan" data-genre="pop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/nho_em_8_lan.jpg" alt="Bìa album CONGBDAY" loading="lazy">
+                                <span class="song-number">05</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Nhớ em 8 lần</h3>
+                                    <p class="artist">CONGB, Mason Nguyễn, TEZ</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Pop</span>
+                                <span>4:02 · 2026</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Nhớ Em 8 Lần">
+                                <source src="assets/audio/nho_em_8_lan.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>CONGB, Mason Nguyễn, TEZ</dd>
+                                        <dt>Album</dt>
+                                        <dd>CONGBDAY</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Pop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2026</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>4:02</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        Nhớ nhớ nhớ nhớ em
+                                        Nhớ nhớ nhớ nhớ em
+                                        Hai ta đứng giữa bầu trời đang ngập tràn ánh nắng
+                                        Hôm nay mang theo lời chào là cả lời chúc rằng
+                                        Bình yên nhớ hạnh phúc nhớ được viết lên từ trong tim
+                                        Cả thanh xuân nhẹ thu vào những tấm hình
+
+                                        Là hàng trăm thước phim anh cứ bâng khuâng ngồi xem thôi
+                                        Và thời gian đứng im khi em lần đầu nhìn anh cười
+                                        Tua lại tua lại ngay đoạn vừa biết tên em
+                                        Rồi ngẩn ngơ thao thức luôn nguyên đêm
+                                        Từng ngây ngô đầu tiên tưởng như mới hôm qua
+
+                                        Rồi trong chớp mắt chúng ta đã đều đi trên hành trình mới
+                                        Giờ đây trước mắt chỉ có một màn mưa rơi ướt nụ cười
+                                        Dù cho lâu đến mấy bao nhiêu đổi thay
+                                        Thì từng kí ức ấy vẫn mãi ở đây
+                                        Đừng quên nhớ nhớ mai sau ta gặp nhau
+                                        Anh sẽ không quên
+
+                                        Nhớ nhớ nhớ nhớ em và
+                                        Nhớ nhớ nhớ nhớ em
+                                        Nhớ em vô cực lần vô cực lần
+                                        Nhớ em vô cùng tận vô cùng tận
+                                        Nhớ nhớ nhớ nhớ em và
+                                        Nhớ nhớ nhớ nhớ em
+                                        Nhớ em vô cực lần vô cực lần
+                                        Nhớ em vô cùng tận vô cùng tận
+                                        
+                                        보고 싶다
+                                        คิดถึงเธอนะ
+                                        会いたい
+                                        我想你
+                                        Sao mà bây giờ nói ra câu gì thì đều là I miss you uh uh uh
+                                        
+                                        Bảy ngày đều nhớ em tám lần nhưng mà số tám ấy nằm ngang
+                                        Lục lại những tấm hình ta chụp để anh sống lại những năm tháng
+                                        Tương tư về những ngày mình cùng ba hoa đến tận sáng
+                                        Từ say hi thành say bye cũng chưa một phút nào hận nàng
+                                        Còn những kỉ niệm đẹp đẽ này con tim anh vẫn giữ
+                                        Sáu trăm mười ba ngàn giờ hay là lâu hơn nữa
+                                        Để đến khi ta gặp gỡ mai sau này anh vẫn sẽ nở nụ cười dù cho
+                                        
+                                        Đêm nay con tim anh giá lạnh tìm hình ảnh em in trong từng hạt mưa rơi (I miss you)
+                                        Dù phải xa nhau đi qua bao nhiêu tháng ngày (babe)
+                                        Thước phim về em bên trong anh còn chưa nguôi
+                                        Giữ những khoảnh khắc ấy mãi về sau
+                                        Baby anh muốn được thấy em luôn vui cười (ah hah)
+                                        Còn bao dở dang mình chưa kịp nói thì hãy giữ lại trao nhau vào lần tới
+                                        
+                                        Rồi trong chớp mắt chúng ta đã đều đi trên hành trình mới
+                                        Giờ đây trước mắt chỉ có một màn mưa rơi ướt nụ cười
+                                        Dù cho lâu đến mấy bao nhiêu đổi thay
+                                        Thì từng kí ức ấy vẫn mãi ở đây
+                                        Đừng quên nhớ nhớ mai sau ta gặp nhau
+                                        
+                                        Nhìn nhau lâu thêm vài giây
+                                        Lặng im cầm chặt đôi tay
+                                        Cùng níu giữ lấy mỗi tích tắc của đoạn đường đẹp như giấc mơ
+                                        Sẽ chẳng thể nào có thêm bao giờ
+                                        Thật tốt biết mấy khi đã được ở bên em
+                                        Vào những ngày tháng ấy
+                                        
+                                        Rồi trong chớp mắt chúng ta đã đều đi trên hành trình mới
+                                        Giờ đây trước mắt chỉ có một màn mưa rơi ướt nụ cười
+                                        Dù cho lâu đến mấy bao nhiêu đổi thay
+                                        Thì từng kí ức ấy vẫn mãi ở đây
+                                        Đừng quên nhớ nhớ mai sau ta gặp nhau
+                                        Anh sẽ không quên
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về VIVI ENM Co., Ltd. (được thực hiện bởi ASIIX và phân phối kỹ thuật số thông qua Universal Music Group).</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="bai-hat-nay-danh-rieng-cho-minh-em" data-genre="ballad">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/danh_rieng_cho_minh_em.png" alt="Bìa album CONGBDAY" loading="lazy">
+                                <span class="song-number">06</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Bài Hát Này Dành Riêng Cho Mình Em</h3>
+                                    <p class="artist">CONGB, buitruonglinh</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Ballad</span>
+                                <span>3:24 · 2026</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Bài Hát Này Dành Riêng Cho Mình Em">
+                                <source src="assets/audio/danh_rieng_cho_minh_em.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>CONGB, buitruonglinh</dd>
+                                        <dt>Album</dt>
+                                        <dd>CONGBDAY</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Ballad</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2026</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>3:24</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Verse 1: CONGB]
+                                        Nếu em cần một bờ vai khác
+                                        Hay cần một tình yêu mới hơn bây giờ
+                                        Đừng biến anh thành kẻ khờ
+                                        Chính em giờ là người thay đổi
+                                        Hay là anh đã quá sai ngay từ đầu
+                                        Hứa thật lâu là bao lâu
+
+                                        [Pre-Chorus: CONGB]
+                                        Em vội đến rồi vội đi
+                                        Mất em ngay cả khi mọi thứ còn đang dở dang
+                                        Về chuyện tình yêu của chúng ta sau này
+
+                                        [Chorus: CONGB]
+                                        Lần đầu tiên anh thấy, thấy đôi môi em cười như mọi lần trước đây
+                                        Nắng xuyên qua khung trời anh nhìn em mây trắng bay, mà đâu phải là với anh đúng không?
+                                        Và lần đầu tiên anh thấy, thấy mất đi một người trong lòng nhẹ nhõm hơn
+                                        Thấy em vui bên người trong lòng anh nhẹ nhõm hơn
+                                        Vì tình cảm trong anh mọi thứ đã trao em hết
+
+                                        [Verse 2: buitruonglinh]
+                                        Phút giây bên cạnh nhau giờ đã quá xa
+                                        Những sâu đậm chuyện mình chỉ như thoáng qua
+                                        Dù biết anh phải đón lấy sự thật rằng em đang hạnh phúc hơn
+                                        Nhưng anh vẫn yêu em giống như từng lời anh hứa
+                                        Không còn em nữa anh cũng chẳng bỏ được những thói quen
+                                        Khi màn đêm xuống chỉ mỗi mình anh với nỗi nhớ em thôi
+                                        Con tim anh đau nhưng có lẽ đây là
+                                        Kết thúc tốt đẹp nhất cho cả hai
+                                        
+                                        [Chorus: buitruonglinh &amp; CONGB]
+                                        Lần đầu tiên anh thấy, thấy đôi môi em cười như mọi lần trước đây
+                                        Nắng xuyên qua khung trời anh nhìn em mây trắng bay, mà đâu phải là với anh đúng không?
+                                        Và lần đầu tiên anh thấy, thấy mất đi một người trong lòng nhẹ nhõm hơn
+                                        Thấy em vui bên người trong lòng anh nhẹ nhõm hơn
+                                        Vì tình cảm trong anh mọi thứ đã trao em hết
+
+                                        [Instrumental Break]
+
+                                        [Outro: CONGB]
+                                        Lần đầu tiên anh thấy
+                                        Lân đầu tiên thấy em cười như thế này
+                                        Giờ anh phải làm sao cho trái tim này thôi nhớ em
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về VIVI ENM Co., Ltd. (℗ 2026 VIVI ENM, sản xuất điều hành bởi ASIIX và phân phối qua Universal Music Group).</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="em-doi-anh-lau-chua" data-genre="pop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/edalc.png" alt="Bìa album Em Đợi Anh Lâu Chưa" loading="lazy">
+                                <span class="song-number">07</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Em Đợi Anh Lâu Chưa</h3>
+                                    <p class="artist">CONGB</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Pop</span>
+                                <span>4:03 · 2023</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Em Đợi Anh Lâu Chưa">
+                                <source src="assets/audio/edalc.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>CONGB</dd>
+                                        <dt>Album</dt>
+                                        <dd>Em Đợi Anh Lâu Chưa</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Pop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2023</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>4:03</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        Hello em đợi anh lâu chưa
+                                        Xin lỗi em vì phố đông anh tới hơi trễ đã làm em mong nãy giờ
+                                        가자 lên xe anh rồi mình đi nha
+                                        Anh rất vui vì chúng ta nay đã gặp nhau ngoài đời lần đầu
+                                        Thời gian qua mình đã luôn kể nhau nghe mọi vui buồn
+                                        Dù chỉ qua chiếc phone nhưng tình cảm ngày càng lớn
+                                        Mình hợp nhau thật bất ngờ
+                                        Anh đã yêu từ bao giờ chẳng biết (chẳng biết)
+                                        Em thật sự rất đặc biệt
+
+                                        Anh đã đợi em lâu lắm rồi tìm em khắp nơi
+                                        Giờ thì thấy rồi em đây rồi chẳng để em xa anh nữa
+                                        Vì anh không muốn mình bỏ lỡ phút giây nào cùng nhau
+                                        Khắp tinh cầu khổng lồ này anh chỉ muốn ở đây bên em
+                                        
+                                        It's you and I, you and I
+                                        Nghe giọng em ấm áp bên tai everynight
+                                        Là điều làm cho anh vững lòng trước mọi bão giông
+                                        Là thanh âm anh luôn mong ngóng
+                                        Và dù cho ta có những khi cách xa cả ngàn dặm người bình minh người lại đêm khuya
+                                        
+                                        Trái tim mình như mặt trời kia vẫn cháy không bao giờ ngừng
+                                        Sau bao nhiêu là thời gian mình đã luôn
+                                        Sáng tối đều kể nhau nghe mọi vui buồn
+                                        Chỉ qua chiếc phone nhưng tình cảm ngày càng lớn
+                                        Hai ta sao mà hợp nhau thật bất ngờ
+                                        Anh đã yêu người từ bao giờ chẳng biết
+                                        Em thật sự rất đặc biệt
+                                       
+                                        Anh đã đợi em lâu lắm rồi tìm em khắp nơi
+                                        Giờ thì thấy rồi em đây rồi chẳng để em xa anh nữa
+                                        Vì anh không muốn mình bỏ lỡ phút giây nào cùng nhau
+                                        Khắp tinh cầu khổng lồ này anh chỉ muốn ở đây bên em
+                                        You and I, we're lighting up the sky (lighting up the sky)
+                                        
+                                        Anh đã đợi em lâu lắm rồi tìm em khắp nơi
+                                        Giờ thì thấy rồi em đây rồi chẳng để em xa anh nữa
+                                        Vì anh không muốn mình bỏ lỡ phút giây nào cùng nhau
+                                        Khắp tinh cầu khổng lồ này anh chỉ muốn ở đây bên em
+                                        You and I, we're lighting up the sky (lighting up the sky)
+                                        You and I, we're lighting up the sky
+                                        You and I, we're lighting up the sky (lighting up the sky)
+                                        Khắp tinh cầu khổng lồ này anh chỉ muốn ở đây bên em
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về Mustation Entertainment (℗ 2023 Mustation Entertainment) với phần sản xuất âm nhạc do S•HUBE Label thực hiện.</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="tam-thuong" data-genre="ballad">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/tam_thuong.png" alt="Bìa single Tạm Thương" loading="lazy">
+                                <span class="song-number">08</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Tạm Thương (uni.verse ver)</h3>
+                                    <p class="artist">CONGB, Trid Minh</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Ballad</span>
+                                <span>4:12 · 2026</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Tạm Thương">
+                                <source src="assets/audio/tam_thuong.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>CONGB, Trid Minh</dd>
+                                        <dt>Album</dt>
+                                        <dd>- Single -</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Ballad</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2026</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>4:12</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        Mùa thu đã sang rồi
+                                        Làn gió cuốn đám lá khẽ nghiêng rơi
+                                        Tựa ngày nào mình cứ mải mê
+                                        Anh theo em, ta lang thang mãi chẳng chịu về
+
+                                        Nhìn theo nắng ươm vàng
+                                        Để nỗi nhớ cứ thế mãi ngân vang
+                                        Vì em chưa tới
+                                        Đang những ngày đẹp trời
+                                        Mà anh cứ đợi
+
+                                        Đợi một ngày mình lại bên nhau
+                                        Khi ta đã bước qua bao điều
+                                        Hoặc một ngày mình chợt quên nhau
+                                        Khi thời gian đã qua đủ nhiều
+                                        Anh không chắc điều gì là tốt hơn
+                                        Để bù lại ngần ấy những nhớ thương
+
+                                        Như vừa chợp mắt một giấc mơ cuối thu
+                                        Mình anh ở đấy cùng những câu "giá như"
+                                        Ngày em bước đi anh đâu nào hay
+                                        Sao lúc khi em còn ở đây
+                                        Chẳng kịp đưa tay mà giữ lấy
+
+                                        Rồi thu sẽ đến lúc quay lại
+                                        Liệu rằng chúng ta có như vậy?
+                                        Làm sao để có câu trả lời?
+                                        Đành tạm ôm những ký ức về người anh thương
+
+                                        Ngày hôm ấy cũng ở đây
+                                        Bên đường lao xao lá bay
+                                        Chiều hoàng hôn tan vào mưa làm nhòe đi đôi mắt ấy
+                                        Dù tay vẫn nắm chặt tay mà
+                                        Trái tim đã buông
+                                        Điều còn chưa nên câu
+                                        Giờ chẳng cần phải nói làm gì đâu
+
+                                        Ta cứ lạc nhau
+                                        Dù vẫn cùng đi chung lối về
+                                        Mình cố đi chậm thật chậm
+                                        Nhưng sao vẫn chẳng hề đủ lâu..
+
+                                        Đợi một ngày mình lại bên nhau
+                                        Khi ta đã bước qua bao điều
+                                        Hoặc một ngày mình chợt quên nhau
+                                        Khi thời gian đã qua đủ nhiều
+                                        Anh mong chờ từng giây từng giờ
+                                        Để bù lại ngần ấy những nhớ thương
+
+                                        Như vừa chợp mắt một giấc mơ cuối thu
+                                        Mình anh ở đấy cùng những câu "giá như"
+                                        Ngày em bước đi anh đâu nào hay
+                                        Sao lúc khi em còn ở đây
+                                        Chẳng kịp đưa tay mà giữ lấy
+
+                                        Rồi thu sẽ đến lúc quay lại
+                                        Liệu rằng chúng ta có như vậy?
+                                        Làm sao để có câu trả lời?
+                                        Đành tạm ôm những ký ức về người anh thương
+
+                                        Vừa chợp mắt.. Đã cuối thu
+                                        Đôi lời anh cất.. Nơi cuối thư
+                                        Để em biết mai dẫu có ở đâu
+                                        Đến mãi những tháng ngày sau
+                                        Còn một người vẫn luôn ở đây
+
+                                        Rồi thu sẽ đến lúc quay lại
+                                        Liệu rằng chúng ta có như vậy?
+                                        Làm sao để có câu trả lời?
+                                        Đành tạm ôm những ký ức về người
+                                        Dù chẳng thể có câu trả lời
+                                        Một đời ôm những ký ức về người anh thương
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về VIVI ENM Co., Ltd. (℗ 2026 VIVI ENM) và bản quyền phát hành/sản xuất thuộc ASIIX (© 2026 ASIIX).</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="co-doi-dieu" data-genre="pop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/co_doi_dieu.png" alt="Bìa album Lặng" loading="lazy">
+                                <span class="song-number">09</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Có Đôi Điều</h3>
+                                    <p class="artist">Shiki</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Pop</span>
+                                <span>2:54 · 2024</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Có Đôi Điều">
+                                <source src="assets/audio/co_doi_dieu.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>Shiki</dd>
+                                        <dt>Album</dt>
+                                        <dd>Lặng</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Pop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2024</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>2:54</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Verse 1]
+                                        Chắc anh phải nói đôi điều
+                                        Người làm suy tư kìm nén để anh phải trông mong, yeah-yeah
+                                        Sao còn cố giữ trong lòng?
+                                        Để một lần này thôi, no, woah, yes, please
+
+                                        [Chorus]
+                                        Tình yêu này mang tương tư ngàn nỗi đau
+                                        Mang suy tư trên mỗi câu
+                                        But I'm mong cho con tim này mau rung động
+                                        I just wanna tell you that I love you, yeah
+                                        Tình yêu này mang tương tư ngàn nỗi đau
+                                        Mang suy tư trên mỗi câu
+                                        Nhiều tương tư đang chất chứa mong một lần nói ra (Mang suy tư trên mỗi câu)
+
+                                        [Post-Chorus]
+                                        I won't let you go, won't let you go
+                                        Woah
+                                        I won't let you go, won't let you go
+                                        Woah
+
+                                        [Verse 2]
+                                        Xin cho ta bên nhau như là mong cầu (Mong cầu)
+                                        Đôi môi run run ôm em vào trong lòng (Trong lòng)
+                                        Shawty came through, don't wanna flex
+                                        'Cause she's a real one, don't need the check, yeah-yeah
+                                        Cứ thấy nhớ em, anh lại nhớ đến khúc nhạc
+                                        Girl, don't be a naughty, hư nhiều quá anh sẽ phạt
+                                        Strawberry trên môi, laid up bên em thôi, ah
+                                        Yêu anh không cần kéo vì anh đây chỉ thích lôi thôi
+                                       
+                                        [Chorus]
+                                        Tình yêu này mang tương tư ngàn nỗi đau
+                                        Mang suy tư trên mỗi câu
+                                        But I'm mong cho con tim này mau rung động
+                                        I just wanna tell you that I love you, yeah
+                                        Tình yêu này mang tương tư ngàn nỗi đau
+                                        Mang suy tư trên mỗi câu
+                                        Nhiều tương tư đang chất chứa mong một lần nói ra (Mang suy tư trên mỗi câu)
+
+                                        [Post-Chorus]
+                                        I won't let you go, won't let you go
+                                        Woah
+                                        I won't let you go, won't let you go
+                                        Woah
+
+                                        [Breakdown]
+                                        Say that you love me
+                                        Lại gần bên anh vì
+                                        Woah, dành hết tình yêu này trao tặng riêng em
+                                        No, no, no, no
+
+                                        [Outro]
+                                        (I won't let you go, won't let you go)
+                                        (Woah)
+                                        (I won't let you go, won't let you go)
+                                        (Woah)
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm và phân phối thuộc về Warner Recorded Music / Warner Music Vietnam.</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="gia-vo" data-genre="pop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/gia_vo.png" alt="Bìa album Giữa Một Vạn Người" loading="lazy">
+                                <span class="song-number">10</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Giả Vờ</h3>
+                                    <p class="artist">Phùng Khánh Linh</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Pop</span>
+                                <span>4:17 · 2026</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Giả Vờ">
+                                <source src="assets/audio/gia_vo.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>Phùng Khánh Linh</dd>
+                                        <dt>Album</dt>
+                                        <dd>Giữa Một Vạn Người</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Indie Pop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2026</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>4:17</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Verse 1]
+                                        Ngắm lớp màn mưa, sương mờ rơi bên thềm
+                                        Hạ buồn, đông kéo đến giá lạnh chẳng ấm êm
+                                        Đưa em về chốn xa lạ, níu quá khứ êm đềm
+                                        Đâu còn ai bên em từng đêm
+
+                                        [Pre-Chorus]
+                                        Đánh thức ký ức chôn vùi sâu trong đáy lòng
+                                        Hoàng hôn lặng thinh đứng yên nhìn anh theo gió bay
+                                        Khóe mắt đẫm ướt vĩnh biệt anh đến nơi xa lạ
+                                        Xuân tàn, thu phai, không còn anh
+
+                                        [Chorus]
+                                        Giật mình nhận ra quanh mình là bóng tối
+                                        Cô độc giữa núi đồi, trách người sao lạc lối
+                                        Giả vờ thôi mong chờ, giả vờ thôi thẫn thờ
+                                        Một người sẽ lu mờ khi ta thôi còn nhớ
+                                        Giả vờ chưa yêu người, giả vờ chưa biết người
+                                        Cho con tim em thôi vụn vỡ
+
+                                        [Pre-Chorus]
+                                        Đánh thức ký ức chôn vùi sâu trong đáy lòng
+                                        Hoàng hôn lặng thinh đứng yên nhìn anh theo gió bay
+                                        Khóe mắt đẫm ướt vĩnh biệt anh đến nơi xa lạ
+                                        Xuân hạ, thu đông, không còn anh
+                                        
+                                        [Chorus]
+                                        Giật mình nhận ra quanh mình là bóng tối
+                                        Cô độc giữa núi đồi, trách người sao lạc lối
+                                        Giả vờ thôi mong chờ, giả vờ thôi thẫn thờ
+                                        Một người sẽ lu mờ khi ta thôi còn nhớ
+                                        Giả vờ chưa yêu người, giả vờ chưa biết người
+                                        Cho con tim em thôi vụn vỡ
+
+                                        [Bridge]
+                                        Mình lại để lạc nhau đến kiếp nào
+                                        Lời hẹn muôn kiếp thét gào
+                                        Lạc bước giữa đêm mùa đông
+                                        Gạt đi hết từng nỗi nhớ
+                                        Em chờ anh trong giấc mơ
+                                        Xót xa đành cất riêng mình em
+
+                                        [Outro]
+                                        Giả vờ thôi mong chờ, giả vờ thôi thẫn thờ
+                                        Một người sẽ lu mờ khi ta thôi còn nhớ
+                                        Giả vờ chưa yêu người, giả vờ chưa biết người
+                                        Cho con tim em thôi vụn vỡ
+                                        Cho con tim em thôi vụn vỡ
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về Phùng Khánh Linh, được cấp phép phân phối độc quyền cho Black Swan Label LLC (℗ 2026 PHÙNG KHÁNH LINH, UNDER EXCLUSIVE LICENSE TO BLACK SWAN LABEL LLC).</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="khoc-block" data-genre="rock">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/khoc_block.png" alt="Bìa album Giữa Một Vạn Người" loading="lazy">
+                                <span class="song-number">11</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Khóc Blóck</h3>
+                                    <p class="artist">Phùng Khánh Linh</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Rock</span>
+                                <span>3:03 · 2025</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Khóc Blóck">
+                                <source src="assets/audio/khoc_block.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>Phùng Khánh Linh</dd>
+                                        <dt>Album</dt>
+                                        <dd>Giữa Một Vạn Người</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Alternative Rock</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2025</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>3:03</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Intro]
+                                        Khóc, blóck
+
+                                        [Verse 1]
+                                        Tay em bắt xe rời đi, chẳng quay đầu
+                                        Đêm nay biết trôi về đâu?
+                                        Xung quanh bỗng nhiên nhòe đi
+                                        Nhà cao tầng
+                                        Bâng khuâng lướt qua thật nhanh
+
+                                        [Chorus]
+                                        Khóc, blóck
+                                        I don't wanna see you anymore
+                                        Khóc, blóck
+                                        I don't wanna see you anymore
+                                        Em hận, em giận người mình từng yêu
+                                        Ta yêu trong bóng tối, trong mập mờ
+                                        Tháng ngày điên dại ngập tràn mộng mơ
+                                        Em yêu anh bất chấp như người khờ
+
+                                        [Verse 2]
+                                        Loay hoay chạy trốn giữa khoảng không
+                                        Em nghĩ gì?
+                                        Chơi vơi trong đám đông lạ lẫm
+                                        (Em nhận ra rằng mình ngu ngốc)
+                                        Hôn em, anh nói anh phải đi
+                                        Khi bình minh từ xa ló dạng
+                                        Tim anh to lớn quá nhiều ngăn
+                                        (Quá lớn, quá nhiều ngăn)
+                                       
+                                        [Chorus]
+                                        Khóc, blóck
+                                        I don't wanna see you anymore
+                                        Khóc, blóck
+                                        I don't wanna see you anymore
+                                        Em hận, em giận người mình từng yêu
+                                        Ta yêu trong bóng tối, trong mập mờ
+                                        Tháng ngày điên dại ngập tràn mộng mơ
+                                        Em yêu anh bất chấp như người khờ
+
+                                        [Outro]
+                                        Em phải đi về thôi, tạm biệt anh nhé
+                                        I don't wanna see you anymore
+                                        Em phải đi về thôi, tạm biệt anh nhé
+                                        I don't wanna see you anymore
+                                        Em phải đi về thôi
+                                        I don't wanna see you anymore
+                                        Em phải đi về thôi
+                                        I don't wanna see you anymore
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về Phùng Khánh Linh, được cấp phép phân phối độc quyền cho Black Swan Label LLC (℗ 2025 PHÙNG KHÁNH LINH, UNDER EXCLUSIVE LICENSE TO BLACK SWAN LABEL LLC).</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="champion" data-genre="hiphop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/champion.png" alt="Bìa album Đánh Đổi" loading="lazy">
+                                <span class="song-number">12</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Champion</h3>
+                                    <p class="artist">Obito</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Hip-hop</span>
+                                <span>5:43 · 2023</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Champion">
+                                <source src="assets/audio/champion.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>Obito</dd>
+                                        <dt>Album</dt>
+                                        <dd>Đánh Đổi</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Hip-hop/Rap</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2023</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>5:43</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Spoken Intro: Obito's Mother]
+                                        Con cố gắng lên, tuy là con đi thi một mình, nhưng mà có cả một gia đình ở phía sau đồng hành cùng con
+                                        Con đi tới đâu là mẹ sẽ đi theo con tới đó
+                                        Mẹ rất hãnh diện vì có con là con của mẹ, con trai
+
+                                        [Verse 1]
+                                        This is the championship
+                                        Thay lớp da non tao lột xác this is a new game
+                                        Cầm về túi tiền vài trăm triệu tao mua thêm new chain
+                                        Miệng đời tụi mày độc ác, mặc sức mà thêu lên
+                                        Tao đạp đổ hết mọi định kiến, feel like im Lil Wayne
+                                        Little homie im be outside
+                                        Khi còn trẻ tao hay cãi mẹ dù biết là tao sai
+                                        Dùng bạo lực để đổi bài học, sự thơ ngây mau phai
+                                        Khi xung quanh tao toàn là quỷ, niềm tin không trao ai
+                                        Làm sao mày có thể hiểu được, gia phả tao giàu đến mức có thể cho tương lai con mày rẽ ngược
+                                        Mỗi ngày đi tìm dây chun, vào trong kho để buộc tiền tỉ
+                                        Nên đừng đem tiền đặt lên bàn vì linh hồn tao không thể tiêu huỷ được
+                                        Biến cố ập năm tao 16, its fucking hurt
+                                        Tâm hồn xanh cùng với thể xác tao như đã chết
+                                        Tiếng mã tấu nó chặt ngoài cửa giờ còn cả vết
+                                        Những ngày mẹ tao ôm tao khóc vì nợ nó đến
+                                        Nhưng mà big dawg, homie fuck it im a big dawg
+                                        Tao chúc phúc cho những thằng bạn đã khiến tao ít lo
+                                        Năm mười tám tao lên Sài Gòn, "Simple Love" hit to
+                                        Nhưng bị quây bởi lũ linh cẩu, tình thương cũng ít có
+                                        Tao đặt nỗi đau vào từng chữ, những ngày nhìn nội già yếu, thuốc và thuốc phải uống từng cử
+                                        Những ngày nhìn tóc ba bạc, khói thuốc buồn sau cơm từng bữa
+                                        Những ngày không lo không nghĩ của đứa trẻ con cũng không còn nữa
+                                        Nên tao gánh hết mọi áp lực trên lưng tao lướt
+                                        Mưa hay gió, đao hay kiếm không ngăn tao bước
+                                        Sẽ đạt hết tất cả những điều mà tao ao ước
+                                        Chỉ cần thấy gia đình tao cười là coi như phước
+                                        Nên mày biết tao khi tiếp xúc chứ không nên đọc báo
+                                        Chuyện của tao không thằng nào vẽ vì nó sẽ hộc máu
+                                        Thứ tao trải không phải để khoe mà vốn dĩ chỉ để mày hiểu, nơi tao lớn là ổ tệ nạn, phải tìm cách thoát mau
+                                        Woah woah, you fucking get it?
+                                        Tao mất đi cỡ vài tỉ để nhìn cho thấu được ai là tà
+                                        Tao mất đi hai năm trời để tìm con tim này quay về nhà
+                                        Và tao mất đi hết trải nghiệm đẹp của tuổi trẻ khi tao về già
+                                        Yeah tao chính là thằng láu cá khi dùng từ ngữ
+                                        Nhưng không phải do tao mất dạy hay do tao hư
+                                        Đống chất xám này đáng tiền tỉ là vì nó thật
+                                        Nếu đặt cược cả mạng mày vào, mày có dám thử?
+                                        So what, lời nhạc như mưa này là nỗi buồn của tao
+                                        Từng giọt máu, nước mắt, giai điệu trong lòng của tao
+                                        Khi đối diện với dao và kiếm liệu mày có thật sự can đảm, nếu không thì đừng đem vào nhạc vì nó không thật với tao
+                                        Young boy mày đừng nói như là mày hiểu về tao
+                                        Nếu truyện nghe không do tao kể,thì nó không đúng về tao
+                                        Tao sẽ sống cho đến lúc chết tụi mày phải kể về tao
+                                        Nhưng mọi vết thương đặt ở bài hát này sẽ chấm dứt về sau
+                                        Oh god please forgive me for my sins
+                                        Sống như là tội phạm, tay nhúng chàm yeah that’s a thing
+                                        Lội ngược dòng nước chảy xiết, biến câu truyện này thành cổ tích
+                                        Thân xác chằng chịt những vết thương, biến đứa trẻ ngông thành nhà vô địch
+                                        
+                                        [Interlude]
+                                        Yeah, this is Youngtobieedasick
+
+                                        [Chorus]
+                                        Bước ra từ đường phố, tao không cần bằng khen, yeah i’m the champion
+                                        Nhảy số như nhà bank, không làm vì fame, cảnh giác như là đang đi tuần
+                                        Ride with the gang, né đi tiền án, dù phải thêm là bao nhiêu lần
+                                        Giọng thằng này vang, năm trôi theo ngày tháng, bitch im the champion
+                                        Lót vàng trên đường đi, đẹp trai trong từng scene yeah i’m the champ
+                                        Trị liệu bằng âm nhạc, thêm nhánh cho ngành y boy i’m the champ
+                                        Đời tao mỗi khác, khi nhạc tao release u know i’m the champ
+                                        Nhận đau thương mất mát yeah you call me a champ
+
+                                        [Verse 2]
+                                        Yeah tao muốn con Rollie, bốn bánh double R
+                                        Young A$AP thats what they call me, ball like superstar
+                                        Tao bẻ xích đang mắc ở chân chỉ để lại bóng ở trên radar
+                                        Đem cuộc đời tao vào trong nhạc nếu mày muốn check tao chấp thêm var woah
+                                        Miệng tao rap “ra lời” theo cả nghĩa bóng lẫn nghĩa đen
+                                        Mạch tao đập ở trên đất Việt, nhưng nhạc tao rap là Mỹ Đen
+                                        Double money count it up làm việc
+                                        Bằng miệng tao chỉ seen
+                                        Michael Jackson khi hành động, đi lùi lên đầu moonwalking
+                                        Vô cực flow, choppa loaded, brrrrangg wouuuh
+                                        Simple love năm 18, đưa tao bay khắp Việt Nam, rock the motherfucking show
+                                        Bán linh hồn, lil homie, thats a no
+                                        Vẫn ở đâu đó, get lit with the mob, là ngọn lửa của đường phố
+                                        Ayyy you know the code is whut, yeah CL5 in this shit
+                                        Vững trên top này không cần gank, OTĐ fly with this kick
+                                        Vali tiền này cho gia đình, yeah I'm so high in this bitch
+                                        Chất thêm lên từng cọc từng cọc, ain't gonna cap this shit lit
+                                        2020, tao chào ngành nhạc, nhảy từ không lên một trăm
+                                        Tụi nó đồn tao mất linh hồn, one hit wonder, có gì căng?
+                                        2022, lòng đầy sẹo, trái tim nóng giờ như là băng
+                                        Tao nhìn đời bằng con mắt khác xong tiền tao phất lên như trực thăng
+                                        Straight to the top, not gonna stop, had to get out the fame and shit
+                                        Tao thích làm bất động sảng hơn là giang hồ trên nhạc vì tao biết nó không ra được việc
+                                        Thứ mà tao muốn, tao lấy cho bằng được, tao rap điều tao trải là thiệt
+                                        Tao đem đốt hết đau đớn vào trang nhạc mà tao viết xong kiếm thêm vài cục tiền legit
+                                        [Chorus]
+                                        Bước ra từ đường phố, tao không cần bằng khen, yeah i’m the champion
+                                        Nhảy số như nhà bank, không làm vì fame, cảnh giác như là đang đi tuần
+                                        Ride with the gang, né đi tiền án, dù phải thêm là bao nhiêu lần
+                                        Giọng thằng này vang, năm trôi theo ngày tháng, bitch im the champion
+                                        Lót vàng trên đường đi, đẹp trai trong từng scene yeah i’m the champ
+                                        Trị liệu bằng âm nhạc, thêm nhánh cho ngành y boy i’m the champ
+                                        Đời tao mỗi khác, khi nhạc tao release u know i’m the champ
+                                        Nhận đau thương mất mát biến nó thành tiền tỉ yeah you call me a champ
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về AHR (℗ 2023 AHR) và phân phối kỹ thuật số thông qua 311synd.</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="chim-sau" data-genre="hiphop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/chim_sau.png" alt="Bìa album 99%" loading="lazy">
+                                <span class="song-number">13</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Chìm Sâu</h3>
+                                    <p class="artist">MCK, Trung Trần</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Hip-hop</span>
+                                <span>2:36 · 2022</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Chìm Sâu">
+                                <source src="assets/audio/chim_sau.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>MCK, Trung Trần</dd>
+                                        <dt>Album</dt>
+                                        <dd>99%</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Hip-hop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2022</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>2:36</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Verse 1: RPT MCK]
+                                        Tại vì sao bao lâu nay anh thì thầm thả gió cuốn bay đi
+                                        Chạm vào môi đan vào tay của em
+                                        Ta đi chung bước với thời gian
+                                        Một nụ hôn thay cho bao nụ hồng em có muốn ngay khi
+                                        Ta vừa gặp nhau?
+
+                                        [Chorus: RPT MCK]
+                                        You got me, got me chìm sâu, but I'm all go
+                                        Baby, anh không muốn em phải buông lệ sầu hoen đôi chân mi
+                                        You got me, got me chìm sâu, but I’m all go
+                                        Anh chỉ mong em hạnh phúc trên cuộc đời này kể cả khi ta phân li
+
+                                        [Verse 2: RPT MCK]
+                                        My mind is a mess (My mind), em đẹp từng centimet
+                                        Babe, don't foolin' me (Babe, don’t foolin' me), em chỉ cần sayin' "Yes"
+                                        Bởi vì anh sẽ cố dẫn em vào tròng (Sẽ dẫn em vào tròng), nói hết những câu thật lòng (Yeah, nói thật lòng)
+                                        Smoke weed, get high, mặc kệ bad vibe của last night
+
+                                        [Pre-Chorus: RPT MCK]
+                                        Vì cho dù là còn thương, hay cho dù là đã quên
+                                        Chỉ cần còn tình yêu là ta sẽ đến được thiên đường
+                                        Mình quấn quýt vào nhau (Vào nhau), thật lâu (Thật lâu)
+                                        Rồi sẽ phải đến lúc em gật đầu
+                                        
+                                        [Chorus: RPT MCK]
+                                        You got me, got me chìm sâu, but I'm all go
+                                        Baby, anh không muốn em phải buông lệ sầu hoen đôi chân mi
+                                        You got me, got me chìm sâu, but I'm all go
+                                        Anh chỉ mong em hạnh phúc trên cuộc đời này kể cả khi ta phân li
+
+                                        [Verse 3: Trung Trần]
+                                        Là bởi vì em quá xinh đẹp, quá đỗi yêu kiều
+                                        Xung quanh bao nhiêu cậu trai muốn chiếm tim em
+                                        Nhưng chỉ có anh ở đây si mê em nhường này
+                                        Vậy đừng phí thêm thời gian, hãy hôn anh đúng khi màn đêm
+                                        Buông trên phím đàn, ta như mơ màng
+                                        Đôi chân miên man, đam mê tiếng nhạc ooh-ooh
+                                        Và để rồi khi bình minh vương trên môi êm
+                                        Anh nâng đôi tay, để nói với em
+
+                                        [Chorus: RPT MCK &amp; Trung Trần]
+                                        You got me, got me chìm sâu, but I'm all go (But I'm all go)
+                                        Baby, anh không muốn em phải buông lệ sầu hoen đôi chân mi
+                                        You got me, got me chìm sâu, but I'm all go (But I’m all go)
+                                        Anh chỉ mong em hạnh phúc trên cuộc đời này kể cả khi ta phân li (Oh)                                             
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về RPT MCK, được cấp phép phát hành độc quyền cho CDSL (℗ 2022 RPT MCK, exclusively licensed to CDSL).</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="nguyen-van-muoi" data-genre="hiphop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/nguyen_van_muoi.png" alt="Bìa album HVL" loading="lazy">
+                                <span class="song-number">14</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>Nguyễn Văn Mười</h3>
+                                    <p class="artist">MCK</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Hip-hop</span>
+                                <span>4:01 · 2026</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát Nguyễn Văn Mười">
+                                <source src="assets/audio/nguyen_van_muoi.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>MCK</dd>
+                                        <dt>Album</dt>
+                                        <dd>HVL</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Hip-hop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2026</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>4:01</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Verse 1]
+                                        Thôi, cứ như vậy đi, đã đến lúc dừng lại
+                                        Nhưng sẽ luôn còn khao khát được yêu
+                                        Thôi, cứ như vậy đi, đã đến lúc dừng lại
+                                        Vì anh biết yêu là không dễ dàng
+                                        Cùng bao nhiêu tổn thương đang mang
+
+                                        [Chorus]
+                                        Và nếu lúc ấy, anh nhìn vào đôi mắt em
+                                        Để biết em đang nghĩ gì, lau đi giọt lệ trên mi
+                                        Và nếu lúc ấy, vẫn quan tâm nhau như giây phút đầu
+                                        Vì em chẳng thể yêu một người vô tâm
+                                        Không yêu một người vô tâm
+
+                                        [Verse 2]
+                                        Thật sự rất khó để yêu, để tin, để thương, để nhớ một người, oh-oh-oh
+                                        Vì chẳng ai muốn bỏ ra thời gian để nhận về bao tiếc nuối
+                                        Tìm lại trong hai ta bao nhiêu những kí ức đẹp
+                                        Đôi khi câu yêu thương em đã giấu đi, những khi anh không ở đây
+
+                                        [Pre-Chorus]
+                                        Và nếu lúc ấy, đã không đánh mất em
+                                        Anh đã không quay lại trước khi ta gặp
+                                        Gió đông đã chẳng còn lạnh lẽo
+                                        
+                                        [Chorus]
+                                        Và nếu lúc ấy, anh nhìn vào đôi mắt em
+                                        Để biết em đang nghĩ gì, lau đi giọt lệ trên mi
+                                        Và nếu lúc ấy, vẫn quan tâm nhau như giây phút đầu
+                                        Vì em chẳng thể yêu một người vô tâm
+                                        Không yêu một người vô tâm
+                                        (Huh-uh-uh-uh, uh-uh-huh-uh-uh-uh-uh)
+
+                                        [Bridge]
+                                        Nếu thực sự ta xa rời thì anh không thể viết về người anh yêu tràn đầy sức sống
+                                        Giống như một giấc mơ chưa kịp đặt tên
+                                        Dắt anh đi xa dần bóng hình em
+
+                                        [Chorus]
+                                        Và nếu lúc ấy, anh nhìn vào đôi mắt em
+                                        Để biết em đang nghĩ gì (Biết em đang nghĩ gì)
+                                        Lau đi giọt lệ trên mi (Lau đi giọt lệ trên mi)
+                                        Và nếu lúc ấy, vẫn quan tâm nhau như giây phút đầu (Huh-uh)
+                                        Vì em chẳng thể yêu một người vô tâm
+                                        Không yêu một người vô tâm
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm và phân phối thuộc về 311synd (℗ 2026 @ 311synd).</p>
+                                </div>
+                            </details>
+                        </article>
+
+                        <article class="song" id="no-label" data-genre="hiphop">
+                            <div class="cover-wrap">
+                                <img class="song-image" src="assets/covers/no_label.png" alt="Bìa single NOL4B3L" loading="lazy">
+                                <span class="song-number">15</span>
+                            </div>
+                            <div class="song-header">
+                                <div>
+                                    <h3>NOL4B3L</h3>
+                                    <p class="artist">RPT MCK, Thành Draw, RPT Orijinn</p>
+                                </div>
+                            </div>
+                            <div class="song-meta">
+                                <span class="tag">Hip-hop</span>
+                                <span>4:24 · 2025</span>
+                            </div>
+                            <audio controls preload="none" aria-label="Phát NOL4B3L">
+                                <source src="assets/audio/N0L4B3L.mp3" type="audio/mpeg">Trình duyệt không hỗ trợ phát audio.
+                            </audio>
+                            <details>
+                                <summary>Thông tin bài hát &amp; lời bài hát</summary>
+                                <div class="details-body">
+                                    <dl class="data-list">
+                                        <dt>Ca sĩ / nghệ sĩ</dt>
+                                        <dd>RPT MCK, Thành Draw, RPT Orijinn</dd>
+                                        <dt>Album</dt>
+                                        <dd>- Single -</dd>
+                                        <dt>Thể loại</dt>
+                                        <dd>Hip-hop</dd>
+                                        <dt>Năm phát hành</dt>
+                                        <dd>2025</dd>
+                                        <dt>Thời lượng</dt>
+                                        <dd>4:24</dd>
+                                    </dl>
+                                    <div class="lyrics">
+                                        <h4>Lời bài hát</h4>
+                                        [Intro:]
+                                        Ê-a-ô-ê-a (x4)
+
+                                        [MCK ver:]
+                                        Cảm giác tao biết quá nhiều nên tao không rap được tiếp
+                                        Đã 2 năm kể từ lần cuối anh em tao trượt tuyết
+                                        Ngắm nhìn ngành công nghiệp và những sản phẩm đã được chiết
+                                        Và thấy mọi thứ đã bão hòa và những con quái vật đã ngủ thiếp
+                                        Nhắm mắt lại để không thấy sự thật quá khủng khiếp
+                                        Hip hop sẽ tự chết mà chẳng cần ai phải giết
+                                        Thằng nào từng ở trên đỉnh cao tao nghĩ là chúng mày biết
+                                        Cố cứu lấy âm nhạc là một nỗ lực không cần thiết
+                                        Chúng nó cứ bảo tao thằng này đúng là điên
+                                        Tao đặt một câu hỏi, "uh tại sao lại không nhở?"
+                                        30 viên đạn này, chỉ cần trúng là xuyên
+                                        Đừng hỏi tại sao lúc đấy ngành nhạc lại không thở, huh
+                                        N0l4b3l
+                                        Địa ngục chưa bỏ không, thề chưa thành Phật quả
+                                        Chúng sinh khi độ hết, mới chứng đảng bồ đề
+                                        Tao chỉ mong sao, mấy cái thằng cu cháu lớn thành chú rồi phát lại phong bao
+                                        Tao không thấy Phật ở ngoài, tao có Phật ở trong tao
+                                        Trên đỉnh cao mà tay chân mày toàn gông và xích
+                                        Thì đứng ở đấy làm gì cho bọn kền kền châm và chích?
+                                        Cao thủ đã quen đòn của bọn tiểu nhân công và kích
+                                        Tao vẫn là tao, bọn lứa sau trông mà thích
+                                        Mà đã quá rén rồi, chân run, ngực mày khép
+                                        Chính mày chọn vị trí này nên đâu còn chỗ để nép
+                                        "Sự thịnh vượng, ghét tiếng ồn", lấy giấy ra mà chép
+                                        Nhìn mày gào lên để lấy sự chú ý, khung cảnh quá là đẹp
+                                        Cho những hư ảo này tan dần
+                                        Chính điện phảng phất mùi nhang trầm
+                                        Sự thật trong tay tao đang cầm
+                                        Chẳng còn tiếng nói nữa, what?
+
+                                        [Orijinn ver:]
+                                        Âm thanh này vang ra tràn qua loa là gây nổ
+                                        Lưu Ka vừa băng qua, ông ba mươi về xây tổ
+                                        Đấm nát từ tay không, bàn tay tao dựng cơ đồ
+                                        RPT GANG for the fam, N0L4B3L
+                                        (What)
+                                        Âm thanh này vang ra, tràn qua loa là gây nổ
+                                        Lưu Ka vừa băng qua, ông ba mươi về xây tổ
+                                        Năm năm, từ tay không, bàn tay tao dựng cơ đồ
+                                        R-P-T-G-A-N-G for the fam, no label
+                                        Under hay là mainstream, toàn là chuyên gia bịa mõm
+                                        Kick bass đập văng ra như là thiên la địa võng
+                                        Trapstar cần thăng hoa, chỉ cần đôi ba bình bóng
+                                        Rapper giờ say hi làm fan hơi bị hẫng
+                                        Tao là người trần mắt thịt nhưng mà đố bọn đần mày bắt kịp
+                                        Em yêu muốn được tác nghiệp sau vài lần thằng bố mày ngắt nhịp
+                                        Ba cái văn xe ôm để lòe trẻ con tốt nhất nên cất đi
+                                        Bật lại bài này lên nghe nếu mày vẫn chưa hiểu rõ cái vấn đề
+                                        Lời đồn đại trong vách, mồm họ đi mách, đôi tai thường nghe
+                                        Trầm hương đen phảng phất, hảo hán chẳng chấp dăm ba lời khè
+                                        Đứng trên đỉnh núi tuyết, ngắm nhìn, nuối tiếc, đấm ba đường K
+                                        Còn một khi đã rap thì mày phải rap cho ra vấn đề, ah
+                                        Âm thanh này vang ra, tràn qua loa là gây nổ
+                                        Lưu Ka vừa băng qua, ông ba mươi về xây tổ
+                                        Năm năm, từ tay không, bàn tay tao dựng cơ đồ
+                                        R-P-T-G-A-N-G for the fam, N0L4B3L
+
+                                        [MCK ver:]
+                                        Cho những hư ảo này tan dần
+                                        Chính điện phảng phất mùi nhang trầm
+                                        Sự thật trong tay tao đang cầm
+                                        Chẳng còn tiếng nói nữa, what?
+
+                                        [Thành DRAW ver:]
+                                        Cambiare come le nuvole nel cielo
+                                        Mấy con vợ thay đổi như gió vậy
+                                        Ma l'occhio del cielo nulla può nascondere
+                                        Đừng trách sao tao không tin được
+                                        Đến từ hư vô, tao ngoài luồng giả vờ như mù, câm, điếc
+                                        "Đầu chưa rơi xuống đất", muốn dẹp loạn cát cứ như Trần Thủ Độ
+                                        Con quỷ ở trong tao thì thầm, "Cảnh này đúng là nhu nhược phết"
+                                        Tiền, tài, tình, tù, tội, tao thấy hết, chỉ là chưa tới lượt quyết
+                                        Quá tham, con quá tham, mong ơn trên được xóa tội
+                                        Cừu bỏ đói lâu ngày cũng trở thành sói, trách con quá tham
+                                        Vào sinh, ra tử? Mong anh em bỏ qua cho
+                                        Tự dẫm chân lên lời mình nói, anh chỉ muốn làm con cá to
+                                        Đây rồi, thấy rồi, đến lượt anh lấy rồi
+                                        Bỏ lại hết ân tình trăm năm, anh trèo lên đấy ngồi
+                                        Xấp tiền dày, anh xài xả láng, kiếm lại chả mấy hồi
+                                        Uhm, thời cơ đến, ai lo người đấy thôi
+                                        Thiên hạ thay đổi, âu cũng vì đám giai nhân thủ thế
+                                        Ranh giới mong manh, nghệ thuật trào phúng cũng chỉ như trò hề
+                                        Lí tưởng cao cả cũng chỉ để thay nhau dẫm chân mòn đế
+                                        Tìm được người thay thế, vứt mẹ chiếc ghế mà quay đầu về (Vứt)
+                                        (Cambiare come le nuvole nem cialo)
+                                        (Ma l'occhio del cielo nulla può nascondere)                                       
+                                    </div>
+                                    <p class="player-note">Bản quyền ghi âm thuộc về MCK và AHR (℗ 2025 MCK / ℗ 2025 AHR), phân phối kỹ thuật số thông qua 311synd.</p>
+                                </div>
+                            </details>
+                        </article>
+                    </div>
+                    <p class="gallery-footer">Chọn bộ lọc thể loại phía trên để thu gọn danh sách. Nhấn vào từng tiêu đề chi tiết để đọc trọn vẹn lời bài hát.</p>
+                </section>
+
+                <section id="playlist" class="playlist" aria-labelledby="playlist-title">
+                    <div class="section-header">
+                        <div>
+                            <h2 id="playlist-title">Danh sách tuyển chọn</h2>
+                            <p>Những bản nhạc nổi bật đáng nghe lại nhiều lần</p>
+                        </div>
+                        <span class="tag">06 đề xuất</span>
+                    </div>
+                    <div class="playlist-grid">
+                        <a href="#cho-chut" class="playlist-item">
+                            <img src="assets/covers/cho_chut.jpg" alt="Bìa bài hát chờ chút...">
+                            <span>
+                                <strong>chờ chút...</strong>
+                                <small>CONGB · Pop</small>
+                            </span>
+                        </a>
+                        <a href="#tam-thuong" class="playlist-item">
+                            <img src="assets/covers/tam_thuong.png" alt="Bìa bài hát Tạm Thương">
+                            <span>
+                                <strong>Tạm Thương</strong>
+                                <small>CONGB, Trid Minh · Ballad</small>
+                            </span>
+                        </a>
+                        <a href="#khoc-block" class="playlist-item">
+                            <img src="assets/covers/khoc_block.png" alt="Bìa bài hát Khóc Blóck">
+                            <span>
+                                <strong>Khóc Blóck</strong>
+                                <small>Phùng Khánh Linh · Rock</small>
+                            </span>
+                        </a>
+                        <a href="#co-doi-dieu" class="playlist-item">
+                            <img src="assets/covers/co_doi_dieu.png" alt="Bìa bài hát Có Đôi Điều">
+                            <span>
+                                <strong>Có Đôi Điều</strong>
+                                <small>Shiki · Pop</small>
+                            </span>
+                        </a>
+                        <a href="#champion" class="playlist-item">
+                            <img src="assets/covers/champion.png" alt="Bìa bài hát Champion">
+                            <span>
+                                <strong>Champion</strong>
+                                <small>Obito · Hip-hop</small>
+                            </span>
+                        </a>
+                        <a href="#nguyen-van-muoi" class="playlist-item">
+                            <img src="assets/covers/nguyen_van_muoi.png" alt="Bìa bài hát Nguyễn Văn Mười">
+                            <span>
+                                <strong>Nguyễn Văn Mười</strong>
+                                <small>MCK · Hip-hop</small>
+                            </span>
+                        </a>
+                    </div>
+                </section>
+
+                <section id="add-song" class="add-section" aria-labelledby="add-title">
+                    <aside class="info-panel">
+                        <span class="chip">Dành cho bạn</span>
+                        <h2>Âm nhạc theo cảm xúc</h2>
+                        <p class="subtext">Bốn màu sắc âm nhạc tạo nên cá tính riêng cho kho lưu trữ của bạn.</p>
+                        <ul>
+                            <li><strong>Pop:</strong> bắt tai, trẻ trung và giàu sức sống.</li>
+                            <li><strong>Ballad:</strong> sâu lắng, tự sự và giàu cảm xúc.</li>
+                            <li><strong>Hip-hop:</strong> phóng khoáng, nhịp điệu mạnh mẽ và cá tính.</li>
+                            <li><strong>Rock:</strong> gai góc, bùng nổ và đầy năng lượng.</li>
+                        </ul>
+                        <p class="notice">Bạn có thể nghe trọn vẹn 15 bản nhạc trong thư viện ngay cả khi không có kết nối Internet.</p>
+                    </aside>
+
+                    <div class="form-panel">
+                        <h2 id="add-title">Thêm bài hát mới</h2>
+                        <p class="subtext">Điền thông tin bản thu bạn muốn bổ sung vào bộ sưu tập cá nhân.</p>
+                        <form action="form-result.html" method="get">
+                            <div class="form-grid">
+                                <div class="field">
+                                    <label for="songname">Tên bài hát <span class="required">*</span></label>
+                                    <input type="text" id="songname" name="songname" placeholder="Nhập tên bài hát" minlength="2" maxlength="90" required>
+                                </div>
+                                <div class="field">
+                                    <label for="singer">Ca sĩ / nghệ sĩ <span class="required">*</span></label>
+                                    <input type="text" id="singer" name="singer" placeholder="Tên nghệ sĩ" minlength="2" maxlength="80" required>
+                                </div>
+                                <div class="field">
+                                    <label for="album">Album</label>
+                                    <input type="text" id="album" name="album" placeholder="Tên album hoặc Single">
+                                </div>
+                                <div class="field">
+                                    <label for="genre">Thể loại <span class="required">*</span></label>
+                                    <select id="genre" name="genre" required>
+                                        <option value="" selected disabled>Chọn thể loại</option>
+                                        <option>Pop</option>
+                                        <option>Ballad</option>
+                                        <option>Hip-hop</option>
+                                        <option>Rock</option>
+                                        <option>Khác</option>
+                                    </select>
+                                </div>
+                                <div class="field">
+                                    <label for="release">Ngày phát hành</label>
+                                    <input type="date" id="release" name="release">
+                                </div>
+                                <div class="field">
+                                    <label for="audiofile">Tệp nhạc</label>
+                                    <input type="file" id="audiofile" accept="audio/*" aria-describedby="file-note">
+                                    <span class="notice" id="file-note">Chọn tệp chỉ để minh họa giao diện.</span>
+                                </div>
+                                <div class="field full">
+                                    <label for="lyrics">Lời bài hát / ghi chú</label>
+                                    <textarea id="lyrics" name="lyrics" placeholder="Nhập lời bài hát hoặc cảm nhận của bạn tại đây..."></textarea>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" type="submit">✓ Ghi nhận thông tin</button>
+                            <p class="notice">Thông tin sau khi gửi chỉ hiển thị trang xác nhận, không được lưu vào thư viện.</p>
+                        </form>
+                    </div>
+                </section>
+
+                <footer class="footer">
+                    <span>© 2026 VibeVault. Không gian âm nhạc của riêng bạn.</span>
+                    <span>Curated with passion ♫</span>
+                </footer>
+            </main>
+        </div>
+    </body>
+</html>
